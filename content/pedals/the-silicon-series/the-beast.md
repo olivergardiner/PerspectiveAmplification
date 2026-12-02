@@ -2,15 +2,15 @@
 
 **tl;dr: A ProCo Rat-style distortion with a far more flexible tone control and switchable symmetric or asymmetric clipping.**
 
-The Rat is one of the great distortion pedals, and a lovely example of how much character can come from very few parts. There is one op amp doing the gain, a pair of diodes doing the clipping, a single knob to tame the top end and a simple buffer to drive the outside world. The Beast keeps the heart of that circuit, the heavily driven, slow op amp, and changes two things. The Rat's tone control makes way for the Valve Wizard's "Bone-Ray" tone stack, and a switch lets you choose how the signal is clipped.
+The Rat is one of the great distortion pedals, and a lovely example of how much character can come from very few parts. There is one op amp doing the gain, a pair of diodes doing the clipping, a single knob to tame the top end and a simple buffer to drive the outside world. The Beast keeps the heart of that circuit, the heavily driven, slow op amp, and changes two things. The Rat’s tone control makes way for the Valve Wizard’s “Bone-Ray” tone stack, and a switch lets you choose how the signal is clipped.
 
-*[Photo: the finished Beast]*
+[![The Beast pedal (holding image)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Beast.png)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Beast.png)
 
 ## The gain stage
 
-[![Schematic: op amp gain stage](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Gain.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Gain.svg)
-
 The gain stage is a standard non-inverting amplifier, with the Distortion pot (100k in the original) as the feedback resistor. The clever part is underneath: instead of one resistor and capacitor to ground, the Rat has two series networks in parallel.
+
+[![Schematic: op amp gain stage](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Gain.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Gain.svg)
 
 | Network | Corner frequency | Gain it adds at maximum Distortion |
 | --- | --- | --- |
@@ -25,21 +25,21 @@ The original op amp is the LM308, which by modern standards is not very good. In
 
 $$f_{max} = \frac{SR}{2 \pi V_{peak}}$$
 
-With an output swing of around 3.5V peak from a 9V supply, that is under 14kHz for the LM308, against several hundred kilohertz for the TL071. With a clipped signal, which wants to jump from one extreme to the other, the effect is to slope off the edges. The op amp also runs short of gain at high frequencies, so you never really get all of that 67dB. Together these soften the fizz and give the Rat much of its thick, slightly spongy feel.
+With an output swing of around 3.5V peak from a 9V supply, that is under 14kHz for the LM308, against several hundred kilohertz for the TL071. With a clipped signal, which wants to jump from one extreme to the other, the effect is to slope off the edges. The op amp also runs short of gain at high frequencies, so you never really get all of that 67dB. Together, these soften the fizz and give the Rat much of its thick, slightly spongy feel.
 
-The LM308 is obsolete, although it is possible to track down used and New Old Stock (NOS) parts online. However, the best device to use is now the OP07 – a current part that requires no external compensation, has a reliable Slew Rate of 0.3V/µs, and is available in both DIP and SMT form. The PCB comes in two versions – one with a DIP socket fitted for the op amp with a linkable compensation capacitor, and one with a SMT OP07 fitted. If you’re set on using a NOS part or another amplifier altogether, then you can choose the “Custom Shop” version. Otherwise, just stick with the stock OP07. NB: On the custom shop, only fit the compensation link for amplifiers that need it – e.g. don’t fit it for a DIP OP07.
+The LM308 is obsolete, although it is possible to track down used and New Old Stock (NOS) parts online. However, the best device to use is now the OP07 – a current part that requires no external compensation, has a reliable slew rate of 0.3V/µs, and is available in both DIP and SMT form. The PCB comes in two versions: one with a DIP socket fitted for the op amp with a linkable compensation capacitor, and one with an SMT OP07 fitted. If you’re set on using a NOS part or another op amp altogether, then you can choose the “Custom Shop” version. Otherwise, just stick with the stock OP07. NB: On the custom shop, only fit the compensation link for op amps that need it – e.g. don’t fit it for a DIP OP07.
 
 ## Clipping
 
-[![Schematic: clipping, tone stack and output](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tone-1.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tone-1.svg)
-
 After the op amp in the original Rat, the signal passes through a coupling capacitor and a 1k resistor to a pair of back-to-back silicon diodes to ground (1N914 or 1N4148). Once the signal exceeds a diode’s forward voltage, roughly 0.6V, the diode conducts, and the top of the waveform is flattened. This is hard clipping, in contrast to the softer Tube Screamer arrangement with the diodes in the op amp’s feedback loop.
+
+[![Schematic: clipping, tone stack and output](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tone-1.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tone-1.svg)
 
 The Beast has two diodes in series for each half of the waveform. The Symmetry switch can short out one diode on one side, and the configuration link does the same on the other. With the link fitted, the switch selects 1+1 (symmetric) or 2+1 (asymmetric). Without it, the choice is 2+2 (symmetric) or 1+2 (asymmetric), with a higher symmetric threshold and a slightly different character.
 
 ## The Bone-Ray tone stack
 
-The Rat's "Filter" control is a single variable low-pass filter: a 100k pot and 1.5k resistor feeding a 3.3nF capacitor. It works backwards compared with most tone controls, cutting more treble as you turn it up, from a corner of about 32kHz down to under 500Hz. It is effective, but it can only ever take top end away.
+The Rat’s “Filter” control is a single variable low-pass filter: a 100k pot and 1.5k resistor feeding a 3.3nF capacitor. It works backwards compared with most tone controls, cutting more treble as you turn it up, from a corner of about 32kHz down to under 500Hz. It is effective, but it can only ever take top end away.
 
 The Bone-Ray, devised by Merlin Blencowe (the Valve Wizard), is essentially the tilt control from a Big Muff with a second control for the mids.
 
@@ -48,19 +48,17 @@ The Bone-Ray, devised by Merlin Blencowe (the Valve Wizard), is essentially the 
 
 The scooped settings head towards Big Muff territory, while a mid hump helps a heavily distorted sound cut through a band mix. Like any passive tone stack, it loses some signal and is sensitive to what it drives, so it needs to be followed by a high-impedance stage. The Tonestack plots for the Tilt and Mid controls are below:
 
-[![Tone stack response: Tilt](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tilt-small.png)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tilt.png)
+[![Tone stack response: Tilt](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tilt-small-2k.png)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Tilt-2k.png)
 
-[![Tone stack response: Mid](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Mid-small.png)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Mid.png)
+[![Tone stack response: Mid](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Mid-small-2k.png)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Mid-2k.png)
 
 ## Output and power
 
-The original Rat follows its filter with a JFET source follower and a 100k Volume pot. It runs from 9V, with a pair of resistors creating a 4.5V reference for the op amp. Because of the more complex tone controls, with their attendant losses, the Beast follows the Volume control with an op amp buffer with some make-up gain (a factor of 3.4).
+The original Rat follows its filter with a JFET source follower and a 100k Volume pot. It runs from 9V, with a pair of resistors creating a 4.5V reference for the op amp. Because of the more complex tone controls, with their attendant losses, the Beast follows the Volume control with an op amp buffer and some make-up gain (a factor of 3.4 or 10.6dB, which compensates for the 10dB insertion loss in the plots above).
 
 The PSU, below, uses the standard polarity protection and LC filtering found on most Perspective pedals, and the second half of the TL072 is used to provide the virtual ground.
 
 [![Schematic: power supply and virtual ground](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/PSU-1.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/PSU-1.svg)
-
-*[Check: bypass switching and current draw, if they are to be covered]*
 
 ## Controls
 
@@ -72,10 +70,6 @@ The PSU, below, uses the standard polarity protection and LC filtering found on 
 | Volume | Sets the output volume |
 | Symmetry | Selects symmetric or asymmetric clipping |
 
-## Sources
+## The complete schematic
 
-*[Check: this section is not yet on the live page]*
-
-- [ElectroSmash: ProCo Rat analysis](https://electrosmash.com/proco-rat), for the original circuit values
-- [The Amp Garage discussion of the Bone-Ray](https://ampgarage.com/forum/viewtopic.php?t=18392) *[Check: page did not load when tested on 2026-11-30]*
-- Merlin Blencowe, Designing Valve Preamps for Guitar and Bass *[Check: that it covers the Bone-Ray]*
+[![Schematic: complete circuit](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Beast.svg)](https://perspectiveamplification.co.uk/wp-content/uploads/2026/11/Beast.svg)

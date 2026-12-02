@@ -43,7 +43,7 @@ The cart, checkout, account, shop and cookie pages are left out.
 | `pedals/the-glass-series` | has content | 255 | 0 | 2026-09-22 |  |
 | `pedals/the-improbable-series/the-improbability-drive` | has content | 151 | 0 | 2026-09-17 |  |
 | `pedals/the-improbable-series` | has content | 571 | 0 | 2026-11-11 |  |
-| `pedals/the-silicon-series/the-beast` | has content | 1009 | 5 | 2026-11-30 | Photo to follow. Live page still says Level/Output (repo says Volume) and has no Sources |
+| `pedals/the-silicon-series/the-beast` | has content | 1009 | 7 | 2026-11-30 | Matches repo. Holding image in place of photo; no Sources or image alt text yet |
 | `pedals/the-silicon-series/the-horseman` | empty | 0 | 0 | 2026-09-17 |  |
 | `pedals/the-silicon-series/the-mandrake` | stub | 30 | 0 | 2026-09-17 |  |
 | `pedals/the-silicon-series/the-scream-of-the-butterfly` | has content | 375 | 0 | 2026-11-18 | Of interest to write up; schematic needed |
